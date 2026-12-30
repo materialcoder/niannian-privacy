@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="年年有记的技术支持。查阅照片权限、示例星轨和拼图的常见问题，或联系开发者。">
+  <title>技术支持｜年年有记</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #f6f5f1;
+      --paper: #fffefa;
+      --text: #252320;
+      --accent: #70471f;
+      --line: #ded8ce;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #151412;
+        --paper: #211e19;
+        --text: #f4eee3;
+        --accent: #edc08b;
+        --line: #514639;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--text); font: 1rem/1.8 system-ui, -apple-system, sans-serif; }
+    main { max-width: 46rem; margin: clamp(0rem, 4vw, 3rem) auto; padding: clamp(1.25rem, 5vw, 3rem); background: var(--paper); }
+    h1, h2, h3 { line-height: 1.4; }
+    header p { margin-bottom: 0; color: var(--accent); font-weight: 650; }
+    h1 { margin-top: 0.25rem; }
+    section, footer { padding-block: 1.25rem; border-top: 1px solid var(--line); }
+    a { color: var(--accent); text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>年年有记</p>
+      <h1>技术支持</h1>
+    </header>
+    <section aria-labelledby="contact">
+      <h2 id="contact">联系开发者</h2>
+      <p>如果你遇到问题或有反馈，请发邮件至 <a href="mailto:1028106985@qq.com">1028106985@qq.com</a>。</p>
+      <p>反馈问题时，可以附上 iPhone 型号、iOS 版本、App 版本和复现步骤。如需提供截图，请先遮挡私人照片和日记内容。</p>
+    </section>
+    <section aria-labelledby="faq">
+      <h2 id="faq">常见问题</h2>
+      <h3>怎样体验示例或退出示例？</h3>
+      <p>首次打开时点「体验示例星轨」，无需授权相册。在星轨右上角打开设置，再点「退出示例」即可回到自己的记录。</p>
+      <h3>为什么自动导入后，有些照片看不到？</h3>
+      <p>自动整理会读取你授权访问的照片。可在 iPhone「设置」中调整照片访问范围，也可在编辑记录时手动选图。自动整理的照片关联到系统相册原图，原图被删除或失去访问权限后可能无法显示。</p>
+      <h3>怎样保存或分享照片拼图？</h3>
+      <p>在「回忆」中打开拼图，使用「保存到相册」或「分享」。如需之后继续编辑，可把作品保存在「我的珍藏」。</p>
+    </section>
+    <footer>
+      <a href="https://materialcoder.github.io/niannian-privacy/">查看隐私政策</a>
+    </footer>
+  </main>
+</body>
+</html>
