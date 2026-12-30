@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="年年 · 星轨日记的隐私政策。了解生日、日记、照片、地点和人脸数据如何处理，以及如何管理权限和删除数据。">
+  <title>隐私政策｜年年 · 星轨日记</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #f6f5f1;
+      --paper: #fffefa;
+      --text: #252320;
+      --muted: #625b51;
+      --accent: #70471f;
+      --line: #ded8ce;
+      --callout: #f6eee0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #151412;
+        --paper: #211e19;
+        --text: #f4eee3;
+        --muted: #c6bbac;
+        --accent: #edc08b;
+        --line: #514639;
+        --callout: #2e261e;
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+      font: 1rem/1.85 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    main {
+      max-width: 52rem;
+      margin: clamp(0rem, 4vw, 3rem) auto;
+      padding: clamp(1.25rem, 5vw, 3.5rem);
+      border-block: 1px solid var(--line);
+      background: var(--paper);
+    }
+    header { margin-bottom: 2rem; }
+    h1, h2 { line-height: 1.4; }
+    h1 { margin: 0.25rem 0; font-size: clamp(2rem, 5vw, 3rem); }
+    h2 { margin: 0 0 0.75rem; font-size: 1.25rem; }
+    p, ul { margin: 0 0 0.8rem; }
+    ul { padding-inline-start: 1.3em; }
+    li + li { margin-top: 0.45rem; }
+    section { padding-block: 1.45rem; border-top: 1px solid var(--line); }
+    section > :last-child { margin-bottom: 0; }
+    a { color: var(--accent); text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+    .app-name { margin: 0; color: var(--accent); font-weight: 650; }
+    .date { margin-bottom: 1.15rem; color: var(--muted); }
+    .summary { margin: 0; padding: 0.9rem 1rem; background: var(--callout); border-inline-start: 3px solid var(--accent); }
+    @media print {
+      :root { color-scheme: light; --page: #fff; --paper: #fff; --text: #000; --muted: #333; --accent: #333; --line: #bbb; --callout: #fff; }
+      main { margin: 0; padding: 0; border: 0; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="app-name">年年 · 星轨日记</p>
+      <h1>隐私政策</h1>
+      <p class="date">更新日期：<time datetime="2026-12-30">2026 年 12 月 30 日</time></p>
+      <p>本政策适用于「年年 · 星轨日记」iOS 应用，说明我们如何处理你使用生日记录、照片回顾和拼图功能时涉及的信息。</p>
+      <p class="summary">使用「年年」无需注册账号。日记和拼图记录保存在设备上，人脸匹配在设备上完成。查看 iCloud 照片、查询照片拍摄地或主动分享作品时，可能涉及 Apple 系统服务或你选择的分享服务。</p>
+    </header>
+
+    <section aria-labelledby="information">
+      <h2 id="information">我们处理哪些信息</h2>
+      <ul>
+        <li><strong>生日和日记。</strong>你填写的出生日期、可选的出生时间、历法选择，以及记录的日期、标题和文字，用于计算年龄、排列时间轴和显示生日回忆。你填写的回顾文字、地点和拼图设置用于呈现和编辑作品。</li>
+        <li><strong>你授权访问的照片。</strong>使用自动整理、按日期回顾、添加当天照片或年度拼图时，应用会读取授权范围内的照片和相关信息，例如拍摄日期、收藏状态和系统相册中的本地照片标识，用于筛选、排序和显示回忆。</li>
+        <li><strong>你手动选取的照片。</strong>也可以通过系统照片选择器单独选取照片。手动加入日记并保存时，应用会保存压缩后的照片副本。自动关联的照片主要通过本地标识读取系统相册中的原图。</li>
+        <li><strong>照片拍摄地。</strong>相关回顾和拼图功能可读取照片已有的拍摄坐标，通过 Apple 系统地名查询获取城市或地区名称。查询可能需要联网并向 Apple 提供用于查询的坐标。应用不会请求设备的实时定位权限。你也可以手动填写或修改显示的地点。</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="faces">
+      <h2 id="faces">人脸数据如何处理</h2>
+      <p>当你在「四季里的你」中选择参考照片并启动匹配时，应用使用 Apple Vision 和设备上的 Core ML 模型检测人脸、提取人脸特征，并与所选年份内可在本机读取的已授权照片进行相似度比较，用于推荐可能包含同一人的照片。匹配功能可选，你也可以手动选图。</p>
+      <p>人脸特征、用于比较的人脸图像和匹配结果仅在本次编辑期间保留于内存，关闭编辑页面后释放。应用不会将这些数据上传或提供给第三方，也不会把人脸特征或相似度分数写入已保存的作品。保存的作品可以包含你最终选定的照片引用及作品缩略图，其中可能包含人物照片。</p>
+    </section>
+
+    <section aria-labelledby="services">
+      <h2 id="services">系统服务与主动分享</h2>
+      <ul>
+        <li><strong>iCloud 照片。</strong>如果你启用了 iCloud 照片，查看或选取照片时，iOS 可能按你的系统设置从 iCloud 下载照片。人脸批量匹配仅处理本机可读的照片。</li>
+        <li><strong>Apple 地名查询。</strong>照片拍摄地的查询由 Apple 系统服务处理。Apple 对这些服务的数据处理适用其<a href="https://www.apple.com/legal/privacy/szh/">隐私政策</a>。</li>
+        <li><strong>保存与分享。</strong>你可以授权应用将拼图保存到系统相册，也可以通过 iOS 系统分享面板将作品发送到你选择的应用或接收方。作品可能包含照片、日期、文字和地点，分享前可以查看。接收方或分享服务可能保留你发送的内容。</li>
+      </ul>
+      <p>应用未接入开发者运营的后端，也未集成第三方广告或行为分析 SDK。我们不出售个人信息，不使用应用内信息进行广告追踪。</p>
+    </section>
+
+    <section aria-labelledby="retention">
+      <h2 id="retention">保存期限与数据管理</h2>
+      <p>应用将已保存的生日、日记和拼图数据存放在应用私有目录，并使用 iOS 文件保护。数据会随记录保留，直到你移除相应内容或删除应用。系统备份和已导出的副本由你在 iOS、相册或相应服务中另行管理。</p>
+      <ul>
+        <li>你可以在应用内修改生日和日记内容、从记录中移除照片，并在「我的珍藏」中删除拼图。移除记录内的照片或拼图不会删除系统相册中的原图。</li>
+        <li>你可以在 iPhone「设置」中调整应用的照片访问范围或撤回权限。撤回权限可能影响相册扫描、匹配和关联照片的显示，已保存的本地副本和文字仍由你管理。</li>
+        <li>如需清除应用的数据，可在 iOS 中选择「删除 App」。先按需保存作品，已导出的照片、接收方持有的副本和系统备份需分别管理。</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="minors">
+      <h2 id="minors">未成年人隐私</h2>
+      <p>如果你是未成年人，请与父母或其他监护人一起阅读本政策，并在适用法律要求时取得监护人同意后，再授权照片访问、使用人脸匹配或分享作品。涉及他人照片时，请尊重照片中人物的隐私并取得所需同意。</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">政策更新与联系</h2>
+      <p>如应用的数据处理方式发生变化，我们会在此页面更新政策和更新日期。</p>
+      <p>如对隐私或数据管理有疑问，可查看 App Store 产品页的「App 支持」链接，联系开发者。</p>
+    </section>
+  </main>
+</body>
+</html>
